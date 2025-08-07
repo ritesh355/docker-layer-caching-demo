@@ -1,0 +1,12 @@
+{
+  "name": "docker-layer-caching-demo",
+  "version": "1.0.0",
+  "description": "Demo app to test Docker layer caching with GitHub Actions",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "author": "Ritesh Singh",
+  "license": "MIT"
+}
+
